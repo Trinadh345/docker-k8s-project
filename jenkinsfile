@@ -2,14 +2,14 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "trinadh345/devops-app"
+        DOCKER_IMAGE = "trinadh/devops-app"
     }
 
     stages {
 
         stage('Checkout Code') {
             steps {
-                git 'https://github.com/Trinadh345/devops-cicd-project.git'
+                git 'https://github.com/Trinadh345/docker-k8s-project.git'
             }
         }
 
